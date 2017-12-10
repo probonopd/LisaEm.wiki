@@ -1,5 +1,7 @@
 # Welcome to the lisaem wiki
 
+![](https://user-images.githubusercontent.com/2480569/33804293-2f619c5a-dda2-11e7-99d7-8f0300499f83.png)
+
 ## Lisa documentation
 
 * http://www.mirrorservice.org/sites/www.bitsavers.org/pdf/apple/lisa/
