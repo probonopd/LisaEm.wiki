@@ -12,4 +12,6 @@ StuffIt Expander may be needed to be run in WINE
 
 ## System
 
-http://www.applerepairmanuals.com/lisa/software/LOS_archives/
+* ftp://ftp.apple.asimov.net/pub/apple_II/images/applelisa/
+* ftp://wac.callapple.org/pub/66.223.113.50/pub/Lisa/
+* http://www.applerepairmanuals.com/lisa/software/LOS_archives/
