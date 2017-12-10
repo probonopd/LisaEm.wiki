@@ -31,4 +31,12 @@ Successfully extracted to "./Lisa_Offic_Sys_1of5.archive".
 me@host:~/squashfs-root$ unar /home/me/squashfs-root/usr/share/Lisa_Offic_Sys_1of5.archive
 /home/me/squashfs-root/usr/share/Lisa_Offic_Sys_1of5.archive: Compact Pro
   Lisa Office System 1/5.image  (359 B, rsrc)... OK.
+
+wget http://www.applerepairmanuals.com/lisa/software/LOS_archives/Lisa_Offic_Sys_1of5.archive.hqx
+wget http://www.applerepairmanuals.com/lisa/software/LOS_archives/Lisa_Offic_Sys_2of5.archive.hqx
+wget http://www.applerepairmanuals.com/lisa/software/LOS_archives/Lisa_Offic_Sys_3of5.archive.hqx
+wget http://www.applerepairmanuals.com/lisa/software/LOS_archives/Lisa_Offic_Sys_4of5.archive.hqx
+wget http://www.applerepairmanuals.com/lisa/software/LOS_archives/Lisa_Offic_Sys_5of5.archive.hqx
+sudo apt-get -y install unar
+unar ...
 ```
