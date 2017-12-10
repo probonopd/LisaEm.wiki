@@ -38,5 +38,8 @@ wget http://www.applerepairmanuals.com/lisa/software/LOS_archives/Lisa_Offic_Sys
 wget http://www.applerepairmanuals.com/lisa/software/LOS_archives/Lisa_Offic_Sys_4of5.archive.hqx
 wget http://www.applerepairmanuals.com/lisa/software/LOS_archives/Lisa_Offic_Sys_5of5.archive.hqx
 sudo apt-get -y install unar
-unar ...
+find . -name '*.hqx' -exec unar {} \;
+find . -name '*.archive' -exec unar {} \;
+rm *.archive *.rsrc
+find . -name '*.image' -exec sh -c 'mv "$0" "${0%.image}.dc42"' {} \;
 ```
