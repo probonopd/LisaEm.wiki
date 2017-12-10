@@ -19,6 +19,7 @@ http://www.whoopis.com/howtos/lisaem-howto.html
 * http://www.repairyourmac.com/lisa/software/LOS_archives/
 * http://bitsavers.org/bits/Apple/Lisa/twiggy/
 * http://bitsavers.org/bits/Apple/Lisa/xenix_3.0_rel1.0/ - Microsoft/SCO Xenix (unix) and Multiplan
+* http://bitsavers.trailing-edge.com/bits/Apple/Lisa/
 
 ## Extract old Mac archives
 
