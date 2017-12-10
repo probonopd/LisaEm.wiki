@@ -11,6 +11,7 @@ http://www.whoopis.com/howtos/lisaem-howto.html
 
 ## System
 
+* http://bitsavers.org/bits/Apple/Lisa/workshop_2.0/ - dc42 disk images that work out of the box
 * http://www.macmothership.com/lisacontent/sys_lisa.html
 * ftp://ftp.apple.asimov.net/pub/apple_II/images/applelisa/
 * ftp://wac.callapple.org/pub/66.223.113.50/pub/Lisa/
