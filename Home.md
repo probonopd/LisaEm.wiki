@@ -18,3 +18,16 @@ Other
 * ftp://ftp.apple.asimov.net/pub/apple_II/images/applelisa/
 * ftp://wac.callapple.org/pub/66.223.113.50/pub/Lisa/
 * http://www.applerepairmanuals.com/lisa/software/LOS_archives/
+
+# Extract old Mac archives
+
+```
+sudo apt-get install unar # Command line version of The Unarchiver
+me@host:~/squashfs-root$ unar /home/me/squashfs-root/usr/share/Lisa_Offic_Sys_1of5.archive.hqx 
+/home/me/squashfs-root/usr/share/Lisa_Offic_Sys_1of5.archive.hqx: BinHex
+  Lisa_Offic_Sys_1of5.archive  (281031 B)... OK.
+Successfully extracted to "./Lisa_Offic_Sys_1of5.archive".
+me@host:~/squashfs-root$ unar /home/me/squashfs-root/usr/share/Lisa_Offic_Sys_1of5.archive
+/home/me/squashfs-root/usr/share/Lisa_Offic_Sys_1of5.archive: Compact Pro
+  Lisa Office System 1/5.image  (359 B, rsrc)... OK.
+```
