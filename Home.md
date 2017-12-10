@@ -9,7 +9,8 @@
 
 ## LisaEm documentation
 
-http://www.whoopis.com/howtos/lisaem-howto.html
+* http://www.whoopis.com/howtos/lisaem-howto.html
+* Interview with the author http://lowendmac.com/2007/ray-arachelian-creator-of-the-lisa-emulator/
 
 ## System
 
