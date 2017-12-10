@@ -19,7 +19,7 @@ Other
 * ftp://wac.callapple.org/pub/66.223.113.50/pub/Lisa/
 * http://www.applerepairmanuals.com/lisa/software/LOS_archives/
 
-# Extract old Mac archives
+## Extract old Mac archives
 
 ```
 sudo apt-get install unar # Command line version of The Unarchiver
