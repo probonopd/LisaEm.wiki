@@ -8,10 +8,10 @@ http://www.mirrorservice.org/sites/www.bitsavers.org/pdf/apple/lisa/
 
 http://www.whoopis.com/howtos/lisaem-howto.html
 
-StuffIt Expander may be needed to be run in WINE
 
 ## System
 
+* Office Sys 1 from ftp://wac.callapple.org/pub/66.223.113.50/pub/Lisa/Lisa%207%207/
 * ftp://ftp.apple.asimov.net/pub/apple_II/images/applelisa/
 * ftp://wac.callapple.org/pub/66.223.113.50/pub/Lisa/
 * http://www.applerepairmanuals.com/lisa/software/LOS_archives/
